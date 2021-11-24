@@ -1,0 +1,1 @@
+Welcome to the bwxd-website-2022 wiki! We are going to document the code here to ensure that the next year's team can continue working on the project efficiently.
